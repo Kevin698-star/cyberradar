@@ -1,0 +1,114 @@
+
+> cartilla-cyber@1.4.0 test
+> node --experimental-strip-types --test tests/engine.test.mjs tests/book.test.mjs tests/illustrations.test.mjs
+
+TAP version 13
+# (node:4319) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: cada capítulo contiene apertura, lectura íntegra y cierre
+ok 1 - cada capítulo contiene apertura, lectura íntegra y cierre
+  ---
+  duration_ms: 1.571173
+  type: 'test'
+  ...
+# Subtest: el capítulo de canales añade SMS/MMS como página independiente
+ok 2 - el capítulo de canales añade SMS/MMS como página independiente
+  ---
+  duration_ms: 0.181735
+  type: 'test'
+  ...
+# Subtest: 148 páginas complementarias: todos los capítulos amplían conceptos y consejos
+ok 3 - 148 páginas complementarias: todos los capítulos amplían conceptos y consejos
+  ---
+  duration_ms: 0.354375
+  type: 'test'
+  ...
+# Subtest: 28 páginas por capítulo, 196 en total, títulos no repetidos en las ampliaciones
+ok 4 - 28 páginas por capítulo, 196 en total, títulos no repetidos en las ampliaciones
+  ---
+  duration_ms: 0.468157
+  type: 'test'
+  ...
+# (node:4320) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 7 módulos con caso y cinco dimensiones; 35 preguntas + 14 verificaciones
+ok 5 - 7 módulos con caso y cinco dimensiones; 35 preguntas + 14 verificaciones
+  ---
+  duration_ms: 0.967932
+  type: 'test'
+  ...
+# Subtest: todas las respuestas correctas son válidas y puntúan
+ok 6 - todas las respuestas correctas son válidas y puntúan
+  ---
+  duration_ms: 0.460536
+  type: 'test'
+  ...
+# Subtest: relacionar: incompleta y duplicados no se aceptan
+ok 7 - relacionar: incompleta y duplicados no se aceptan
+  ---
+  duration_ms: 0.204589
+  type: 'test'
+  ...
+# Subtest: puntaje ponderado y niveles
+ok 8 - puntaje ponderado y niveles
+  ---
+  duration_ms: 0.143437
+  type: 'test'
+  ...
+# Subtest: orden mezclado estable; no se pierden opciones
+ok 9 - orden mezclado estable; no se pierden opciones
+  ---
+  duration_ms: 1.260514
+  type: 'test'
+  ...
+# Subtest: CSV escapa fórmulas y comillas
+ok 10 - CSV escapa fórmulas y comillas
+  ---
+  duration_ms: 0.223567
+  type: 'test'
+  ...
+# Subtest: 14 imágenes WebP locales, válidas y no vacías
+ok 11 - 14 imágenes WebP locales, válidas y no vacías
+  ---
+  duration_ms: 8.313712
+  type: 'test'
+  ...
+# Subtest: cada imagen importada por el lector existe y no usa una URL externa
+ok 12 - cada imagen importada por el lector existe y no usa una URL externa
+  ---
+  duration_ms: 2.520527
+  type: 'test'
+  ...
+# Subtest: Vite ignora los archivos temporales de Tauri y conserva el puerto de desarrollo
+ok 13 - Vite ignora los archivos temporales de Tauri y conserva el puerto de desarrollo
+  ---
+  duration_ms: 0.714769
+  type: 'test'
+  ...
+# Subtest: el libro usa hojas de dos caras y desactiva el giro con movimiento reducido
+ok 14 - el libro usa hojas de dos caras y desactiva el giro con movimiento reducido
+  ---
+  duration_ms: 0.574598
+  type: 'test'
+  ...
+# Subtest: las 196 páginas tienen una foto asignada y Nexo conserva seis consultas por capítulo
+ok 15 - las 196 páginas tienen una foto asignada y Nexo conserva seis consultas por capítulo
+  ---
+  duration_ms: 0.621249
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 168.855075
+
+Comprobaciones adicionales de la edición 1.4:
+- 12 archivos TS/TSX comprobados mediante transpilation de TypeScript (no typecheck completo).
+- 98 pliegos de lectura representados estáticamente, sin errores de renderizado de componentes.
+- Chromium no completó las nuevas capturas dentro del tiempo disponible; se conservan las referencias de diseño 1.3 debidamente identificadas.
+- Pendiente: npm install, npm run build y comprobación funcional de Tauri/WebView2 en Windows.

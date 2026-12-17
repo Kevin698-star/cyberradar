@@ -1,0 +1,825 @@
+[
+  {
+    "id": 1,
+    "moduleId": 1,
+    "type": "multiple-choice",
+    "question": "¿Cuál es la característica principal de un ataque de ingeniería social en comparación con un ciberataque técnico tradicional?",
+    "explanation": "La ingeniería social aprovecha el factor humano a través del engaño y la persuasión, evitando tener que romper barreras técnicas complejas.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Requiere instalar servidores de gran potencia en la nube."
+      },
+      {
+        "id": "b",
+        "text": "Se enfoca en manipular la psicología humana en lugar de vulnerar sistemas por fuerza bruta."
+      },
+      {
+        "id": "c",
+        "text": "Solo puede llevarse a cabo si la víctima no tiene conexión a internet."
+      },
+      {
+        "id": "d",
+        "text": "Afloja los tornillos físicos de las computadoras para dañarlas."
+      }
+    ],
+    "correctAnswer": "b"
+  },
+  {
+    "id": 2,
+    "moduleId": 1,
+    "type": "true-false",
+    "question": "Los ciberdelincuentes únicamente atacan a grandes empresas o bancos, por lo que los estudiantes de colegio no son blanco de sus engaños.",
+    "explanation": "Los adolescentes son objetivos frecuentes debido a su alta actividad en redes sociales, juegos en línea y el menor nivel de prevención que suelen aplicar.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadero"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctAnswer": "false"
+  },
+  {
+    "id": 3,
+    "moduleId": 1,
+    "type": "fill-blank",
+    "question": "En seguridad informática, se suele llamar ___________ al punto vulnerable de una cadena de protección.",
+    "explanation": "El engaño puede aprovechar vulnerabilidades humanas; la protección es una responsabilidad compartida, no una culpa de las víctimas.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eslabón débil"
+      },
+      {
+        "id": "b",
+        "text": "Antivirus lógico"
+      },
+      {
+        "id": "c",
+        "text": "Cortafuegos técnico"
+      },
+      {
+        "id": "d",
+        "text": "Código fuente"
+      }
+    ],
+    "correctAnswer": "a"
+  },
+  {
+    "id": 4,
+    "moduleId": 1,
+    "type": "matching",
+    "question": "Relacione el término técnico de la columna A con su concepto correspondiente en la columna B:",
+    "explanation": "Asocia con precisión los conceptos fundamentales introducidos en el primer módulo de la cartilla.",
+    "pairs": [
+      {
+        "left": "Ingeniería social",
+        "right": "Manipulación psicológica para obtener datos o acceso."
+      },
+      {
+        "left": "Factor humano",
+        "right": "Las personas y sus comportamientos frente a la seguridad."
+      },
+      {
+        "left": "Vector de ataque",
+        "right": "Medio o canal utilizado para transmitir el engaño."
+      },
+      {
+        "left": "Datos sensibles",
+        "right": "Información privada como claves o números de documento."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "moduleId": 1,
+    "type": "multiple-choice",
+    "question": "Si recibes un mensaje diciendo que ganaste una beca internacional en Pamplona sin haberte postulado jamás, ¿cuál debería ser tu primera reacción crítica?",
+    "explanation": "Los premios o incentivos no solicitados representan un anzuelo clásico para iniciar ataques de captura de datos.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pagar la tasa de envío del certificado inmediatamente."
+      },
+      {
+        "id": "b",
+        "text": "Desconfiar, ya que es una oferta no solicitada que busca recolectar tus datos personales."
+      },
+      {
+        "id": "c",
+        "text": "Enviar una foto de tu tarjeta de identidad para asegurar el cupo."
+      },
+      {
+        "id": "d",
+        "text": "Reenviar el mensaje a todos tus contactos para que ganen también."
+      }
+    ],
+    "correctAnswer": "b"
+  },
+  {
+    "id": 6,
+    "moduleId": 2,
+    "type": "multiple-choice",
+    "question": "¿Cuál de estas situaciones representa mejor un caso de baiting o cebo?",
+    "explanation": "El baiting ofrece un cebo físico o digital para que la curiosidad o codicia de la víctima haga ejecutar el software malicioso.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Enviar mensajes de texto prometiendo encomiendas no entregadas."
+      },
+      {
+        "id": "b",
+        "text": "Dejar un dispositivo físico (como una USB) cargado con código malicioso en un lugar público."
+      },
+      {
+        "id": "c",
+        "text": "Realizar llamadas telefónicas imitando la voz de un familiar."
+      },
+      {
+        "id": "d",
+        "text": "Alterar las antenas de transmisión celular de la ciudad."
+      }
+    ],
+    "correctAnswer": "b"
+  },
+  {
+    "id": 7,
+    "moduleId": 2,
+    "type": "true-false",
+    "question": "El vishing es un tipo de ataque de ingeniería social que se realiza exclusivamente por medio de mensajes escritos en redes sociales.",
+    "explanation": "El vishing utiliza llamadas telefónicas o mensajes de voz (voice phishing), no comunicaciones escritas en texto.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadero"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctAnswer": "false"
+  },
+  {
+    "id": 8,
+    "moduleId": 2,
+    "type": "fill-blank",
+    "question": "Cuando un ciberdelincuente suplanta a una entidad enviando un mensaje de texto corto a tu celular para que ingreses a un enlace engañoso, está ejecutando un ataque de ___________.",
+    "explanation": "Smishing combina las palabras SMS y phishing, en referencia directa a este canal de comunicación.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Smishing"
+      },
+      {
+        "id": "b",
+        "text": "Quishing"
+      },
+      {
+        "id": "c",
+        "text": "Baiting"
+      },
+      {
+        "id": "d",
+        "text": "Shoulder surfing"
+      }
+    ],
+    "correctAnswer": "a"
+  },
+  {
+    "id": 9,
+    "moduleId": 2,
+    "type": "matching",
+    "question": "Relacione el tipo de ataque con el ejemplo que mejor lo representa:",
+    "explanation": "Asocia correctamente cada variante técnica con la situación práctica en la que se manifiesta.",
+    "pairs": [
+      {
+        "left": "Phishing",
+        "right": "Correo masivo falso exigiendo actualizar la clave del banco."
+      },
+      {
+        "left": "Quishing",
+        "right": "Adhesivo con QR falso pegado sobre una mesa con menú digital."
+      },
+      {
+        "left": "Pretexting",
+        "right": "Historias falsas elaboradas para hacerse pasar por soporte técnico."
+      },
+      {
+        "left": "Vishing",
+        "right": "Llamada telefónica advirtiendo sobre un supuesto embargo de cuenta."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "moduleId": 2,
+    "type": "true-false",
+    "question": "El uso no autorizado de códigos QR para redirigir a usuarios a sitios web maliciosos se conoce formalmente como quishing.",
+    "explanation": "El quishing es el término técnico que combina QR code y phishing.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadero"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctAnswer": "true"
+  },
+  {
+    "id": 11,
+    "moduleId": 3,
+    "type": "multiple-choice",
+    "question": "¿Cuál de estos datos puede buscar robar un atacante para tomar control de una cuenta de WhatsApp?",
+    "explanation": "Al apoderarse del código de verificación de WhatsApp, el atacante toma el control del perfil y suplanta la identidad para estafar a la agenda del usuario.",
+    "options": [
+      {
+        "id": "a",
+        "text": "El modelo físico de la pantalla del celular."
+      },
+      {
+        "id": "b",
+        "text": "El código de verificación de 6 dígitos para secuestrar la cuenta y solicitar dinero a los contactos."
+      },
+      {
+        "id": "c",
+        "text": "La lista de reproducciones de música en la aplicación."
+      },
+      {
+        "id": "d",
+        "text": "El nivel de batería disponible en el dispositivo."
+      }
+    ],
+    "correctAnswer": "b"
+  },
+  {
+    "id": 12,
+    "moduleId": 3,
+    "type": "true-false",
+    "question": "En los ataques por redes sociales, las cuentas clonadas de amigos conocidos suelen usarse para pedir dinero prestado o compartir enlaces maliciosos bajo una falsa sensación de confianza.",
+    "explanation": "Los atacantes aprovechan la relación de confianza entre conocidos para superar el filtro de sospecha de la víctima.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadero"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctAnswer": "true"
+  },
+  {
+    "id": 13,
+    "moduleId": 3,
+    "type": "fill-blank",
+    "question": "Los sitios web engañosos que replican la apariencia exacta de una plataforma oficial con el fin de capturar nombres de usuario y contraseñas son conocidos como sitios web ___________.",
+    "explanation": "El término «clonado» o «falso» describe la copia de la interfaz gráfica de un sitio web para inducir al usuario al error.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Clonados o falsos"
+      },
+      {
+        "id": "b",
+        "text": "Encriptados"
+      },
+      {
+        "id": "c",
+        "text": "Certificados"
+      },
+      {
+        "id": "d",
+        "text": "De código abierto"
+      }
+    ],
+    "correctAnswer": "a"
+  },
+  {
+    "id": 14,
+    "moduleId": 3,
+    "type": "matching",
+    "question": "Conecte el canal de ataque con el riesgo digital principal asociado a este:",
+    "explanation": "Muestra cómo los vectores de ataque explotan diferentes medios para cometer delitos cibernéticos específicos.",
+    "pairs": [
+      {
+        "left": "Correo electrónico",
+        "right": "Archivos adjuntos con virus o malware camuflado."
+      },
+      {
+        "left": "Redes sociales",
+        "right": "Pérdida de control del perfil e ingeniería social a la red de contactos."
+      },
+      {
+        "left": "Llamada telefónica",
+        "right": "Extorsión en tiempo real mediante presión psicológica directa."
+      },
+      {
+        "left": "Sitio web falso",
+        "right": "Captura inadvertida de números de tarjeta de crédito e inicios de sesión."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "moduleId": 3,
+    "type": "multiple-choice",
+    "question": "Si una ventana emergente (pop-up) en una página web no oficial te indica que tu dispositivo tiene 13 virus y debes instalar una app urgente para limpiarlo, ¿qué debes hacer?",
+    "explanation": "Estas ventanas emergentes buscan infundir miedo falso para obligar al usuario a descargar software malicioso (scareware).",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hacer clic en instalar inmediatamente para proteger el celular."
+      },
+      {
+        "id": "b",
+        "text": "Cerrar la pestaña o el navegador de inmediato, ya que es una alerta falsa para instalar código malicioso."
+      },
+      {
+        "id": "c",
+        "text": "Ingresar tu número de teléfono para que te llamen a ayudarte."
+      },
+      {
+        "id": "d",
+        "text": "Enviar la alerta al grupo de WhatsApp de tus compañeros."
+      }
+    ],
+    "correctAnswer": "b"
+  },
+  {
+    "id": 16,
+    "moduleId": 4,
+    "type": "multiple-choice",
+    "question": "¿Por qué los ciberdelincuentes utilizan frecuentemente el principio de «urgencia» en sus mensajes?",
+    "explanation": "La urgencia bloquea el pensamiento analítico de las personas, induciéndolas a actuar impulsivamente por temor a una consecuencia inmediata.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque quieren que el usuario actualice sus sistemas a tiempo."
+      },
+      {
+        "id": "b",
+        "text": "Para impedir que la víctima reflexione, verifique la información o consulte con otra persona."
+      },
+      {
+        "id": "c",
+        "text": "Porque los servidores de internet borran los mensajes automáticamente en 5 minutos."
+      },
+      {
+        "id": "d",
+        "text": "Para garantizar que el antivirus no analice el enlace."
+      }
+    ],
+    "correctAnswer": "b"
+  },
+  {
+    "id": 17,
+    "moduleId": 4,
+    "type": "true-false",
+    "question": "La técnica de manipulación basada en el miedo infunde temor a sanciones legales o pérdidas económicas para forzar la obediencia rápida del objetivo.",
+    "explanation": "El miedo anula la capacidad crítica y facilita que las personas sigan instrucciones sin cuestionar.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadero"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctAnswer": "true"
+  },
+  {
+    "id": 18,
+    "moduleId": 4,
+    "type": "fill-blank",
+    "question": "Cuando un ciberdelincuente se presenta como un agente de policía, rector o funcionario bancario, está recurriendo a la estrategia de manipulación conocida como principio de ___________.",
+    "explanation": "La suplantación de figuras de autoridad genera sumisión instantánea por condicionamiento cultural o respeto a las normas.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Autoridad"
+      },
+      {
+        "id": "b",
+        "text": "Simpatía"
+      },
+      {
+        "id": "c",
+        "text": "Escasez"
+      },
+      {
+        "id": "d",
+        "text": "Aprobación social"
+      }
+    ],
+    "correctAnswer": "a"
+  },
+  {
+    "id": 19,
+    "moduleId": 4,
+    "type": "matching",
+    "question": "Relacione el disparador emocional de la columna A con la frase típica del atacante en la columna B:",
+    "explanation": "Identifica los disparadores emocionales más empleados en las campañas de ingeniería social.",
+    "pairs": [
+      {
+        "left": "Urgencia",
+        "right": "«Tiene 10 minutos para pagar o se cierra la cuenta definitivamente»."
+      },
+      {
+        "left": "Miedo",
+        "right": "«Hay una orden de captura emitida a su nombre en este momento»."
+      },
+      {
+        "left": "Codicia",
+        "right": "«Ganó el último iPhone 16 Pro, reclámelo pagando solo el envío»."
+      },
+      {
+        "left": "Curiosidad",
+        "right": "«Mire las fotos privadas que filtraron de los estudiantes de 11°»."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "moduleId": 4,
+    "type": "true-false",
+    "question": "Tomarse una pausa de 30 segundos para respirar y analizar un mensaje alarmante es una forma efectiva de contrarrestar los disparadores emocionales de los ciberdelincuentes.",
+    "explanation": "Pausar rompe el ciclo emocional impulsivo y permite retomar el razonamiento lógico antes de actuar.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadero"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctAnswer": "true"
+  },
+  {
+    "id": 21,
+    "moduleId": 5,
+    "type": "multiple-choice",
+    "question": "Al examinar un correo electrónico sospechoso, ¿cuál de los siguientes detalles es la señal de alerta más clara de que se trata de un engaño?",
+    "explanation": "Un dominio que no coincide con el oficial es una señal de alerta, no una prueba por sí sola. Verifica por otra vía.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Que incluya el logo oficial en buena resolución."
+      },
+      {
+        "id": "b",
+        "text": "Que el dominio del remitente no coincida con el de la entidad que afirma representar."
+      },
+      {
+        "id": "c",
+        "text": "Que esté redactado en idioma español."
+      },
+      {
+        "id": "d",
+        "text": "Que llegue en horario escolar."
+      }
+    ],
+    "correctAnswer": "b"
+  },
+  {
+    "id": 22,
+    "moduleId": 5,
+    "type": "true-false",
+    "question": "Que una página utilice HTTPS garantiza que pertenece a una entidad legítima y está libre de fraude.",
+    "explanation": "HTTPS protege la conexión, pero no garantiza que el sitio pertenezca a la entidad que dice representar. Verifica también el dominio.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadero"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctAnswer": "false"
+  },
+  {
+    "id": 23,
+    "moduleId": 5,
+    "type": "fill-blank",
+    "question": "Los saludos impersonales como «Estimado cliente» o «Querido usuario», en lugar de dirigir el correo a tu nombre real, suelen ser indicio de campañas de phishing ___________.",
+    "explanation": "Los envíos masivos automatizados no suelen personalizar el nombre del destinatario en la plantilla inicial.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Masivas"
+      },
+      {
+        "id": "b",
+        "text": "Personalizadas"
+      },
+      {
+        "id": "c",
+        "text": "Seguras"
+      },
+      {
+        "id": "d",
+        "text": "Encriptadas"
+      }
+    ],
+    "correctAnswer": "a"
+  },
+  {
+    "id": 24,
+    "moduleId": 5,
+    "type": "matching",
+    "question": "Asocie el elemento técnico analizado con su correspondiente señal de alerta:",
+    "explanation": "Evalúa múltiples factores críticos que permiten catalogar un contenido como malicioso.",
+    "pairs": [
+      {
+        "left": "Dirección URL",
+        "right": "Contiene letras cambiadas por números o dominios extraños (ej.: n3tflix.cm)."
+      },
+      {
+        "left": "Texto del mensaje",
+        "right": "Muestra errores gramaticales o palabras en idiomas mezclados."
+      },
+      {
+        "left": "Archivo adjunto",
+        "right": "Posee extensiones ejecutables peligrosas como .exe, .scr o .vbs."
+      },
+      {
+        "left": "Petición principal",
+        "right": "Exige revelar la contraseña o hacer una transferencia urgente."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "moduleId": 5,
+    "type": "multiple-choice",
+    "question": "Recibes una notificación de tu red social favorita informando que iniciaste sesión desde Tokio (Japón), pero tú estás en Pamplona (Norte de Santander). ¿Qué debes deducir?",
+    "explanation": "La ubicación aproximada puede ser imprecisa. Revisa las sesiones desde la aplicación oficial, no desde el enlace del aviso.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Es un error de red y se solucionará solo."
+      },
+      {
+        "id": "b",
+        "text": "Es una alerta que merece verificación desde la aplicación oficial: podría ser acceso no autorizado o una notificación falsa."
+      },
+      {
+        "id": "c",
+        "text": "Tu celular se conectó automáticamente a un satélite internacional."
+      },
+      {
+        "id": "d",
+        "text": "La aplicación cambió tu ubicación de forma automática."
+      }
+    ],
+    "correctAnswer": "b"
+  },
+  {
+    "id": 26,
+    "moduleId": 6,
+    "type": "multiple-choice",
+    "question": "¿Cuál de los siguientes métodos ayuda a crear una contraseña más segura para tus cuentas académicas o personales?",
+    "explanation": "Una contraseña larga, única y difícil de adivinar reduce el riesgo de adivinación y limita el impacto de filtraciones. Un gestor de contraseñas puede ayudarte.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tu fecha de nacimiento seguida de tu primer nombre."
+      },
+      {
+        "id": "b",
+        "text": "12345678 o la palabra «contraseña»."
+      },
+      {
+        "id": "c",
+        "text": "Utilizar una frase larga, única y difícil de adivinar, diferente para cada cuenta."
+      },
+      {
+        "id": "d",
+        "text": "La misma clave que usas para desbloquear el celular de tus amigos."
+      }
+    ],
+    "correctAnswer": "c"
+  },
+  {
+    "id": 27,
+    "moduleId": 6,
+    "type": "true-false",
+    "question": "La regla de «verificación por segundo canal» consiste en llamar por teléfono directamente a la persona que te envió un mensaje sospechoso pidiendo dinero o claves para confirmar si realmente fue ella.",
+    "explanation": "Utilizar una vía alterna e independiente permite descubrir el engaño en caso de que la cuenta del remitente haya sido hackeada.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadero"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctAnswer": "true"
+  },
+  {
+    "id": 28,
+    "moduleId": 6,
+    "type": "fill-blank",
+    "question": "Si la 2FA combina contraseña con un código de una aplicación autenticadora, el segundo factor corresponde a algo que ___________.",
+    "explanation": "Los factores de autenticación combinan conocimiento (saber), posesión (tener) e inherencia (ser).",
+    "options": [
+      {
+        "id": "a",
+        "text": "Posees o tienes"
+      },
+      {
+        "id": "b",
+        "text": "Deseas"
+      },
+      {
+        "id": "c",
+        "text": "Compras"
+      },
+      {
+        "id": "d",
+        "text": "Vendes"
+      }
+    ],
+    "correctAnswer": "a"
+  },
+  {
+    "id": 29,
+    "moduleId": 6,
+    "type": "matching",
+    "question": "Relacione la buena práctica digital con el beneficio directo que le brinda al usuario:",
+    "explanation": "Relaciona acciones de prevención habituales con el nivel de protección que otorgan.",
+    "pairs": [
+      {
+        "left": "Activar 2FA en las cuentas",
+        "right": "Añade una barrera adicional si se filtra tu contraseña."
+      },
+      {
+        "left": "Actualizar el sistema",
+        "right": "Corrige los agujeros de seguridad de las aplicaciones."
+      },
+      {
+        "left": "No guardar claves en equipos públicos",
+        "right": "Evita dejar credenciales guardadas en el navegador compartido."
+      },
+      {
+        "left": "Cerrar sesión al terminar",
+        "right": "Evita dejar una sesión abierta para el siguiente usuario."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "moduleId": 6,
+    "type": "true-false",
+    "question": "Compartir la contraseña de tus redes sociales con tu mejor amigo o pareja demuestra confianza y no representa ningún riesgo de seguridad.",
+    "explanation": "Las credenciales de acceso son intransferibles; compartirlas aumenta el riesgo de accesos no autorizados o filtraciones involuntarias.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadero"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctAnswer": "false"
+  },
+  {
+    "id": 31,
+    "moduleId": 7,
+    "type": "multiple-choice",
+    "question": "Según el Código Penal Colombiano (Ley 1273 de 2009), ¿en qué artículo se sanciona a la persona que ingresa a una cuenta o sistema informático ajeno sin autorización?",
+    "explanation": "El Art. 269A castiga el ingreso indebido o no autorizado a cualquier sistema o perfil informático protegido.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Artículo 269A - Acceso abusivo a un sistema informático."
+      },
+      {
+        "id": "b",
+        "text": "Artículo 269E - Uso de software malicioso."
+      },
+      {
+        "id": "c",
+        "text": "Artículo 269G - Suplantación de sitios web."
+      },
+      {
+        "id": "d",
+        "text": "Artículo 269F - Violación de datos personales."
+      }
+    ],
+    "correctAnswer": "a"
+  },
+  {
+    "id": 32,
+    "moduleId": 7,
+    "type": "true-false",
+    "question": "El artículo 269F contempla el uso o divulgación no autorizada de datos personales contenidos en archivos o bases de datos, con las condiciones previstas en la ley.",
+    "explanation": "El artículo 269F regula la violación de datos personales. La aplicación a cada caso depende de sus hechos y de los requisitos legales.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadero"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctAnswer": "true"
+  },
+  {
+    "id": 33,
+    "moduleId": 7,
+    "type": "fill-blank",
+    "question": "Si un estudiante detecta que están suplantando la página del colegio o de un banco para robar contraseñas, debe poner el caso en conocimiento del CAI Virtual de la ___________ Nacional de Colombia.",
+    "explanation": "El CAI Virtual pertenece a la Dirección de Investigación Criminal de la Policía Nacional de Colombia.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Policía"
+      },
+      {
+        "id": "b",
+        "text": "Armada"
+      },
+      {
+        "id": "c",
+        "text": "Fuerza Aérea"
+      },
+      {
+        "id": "d",
+        "text": "Defensa Civil"
+      }
+    ],
+    "correctAnswer": "a"
+  },
+  {
+    "id": 34,
+    "moduleId": 7,
+    "type": "matching",
+    "question": "Relacione el artículo de la Ley 1273 de 2009 con la conducta delictiva tipificada:",
+    "explanation": "Aplica la legislación penal colombiana en materia de delitos informáticos a conductas cotidianas.",
+    "pairs": [
+      {
+        "left": "Art. 269A",
+        "right": "Entrar al correo de un compañero sin su permiso."
+      },
+      {
+        "left": "Art. 269E",
+        "right": "Enviar un troyano para infectar los equipos de la sala de informática."
+      },
+      {
+        "left": "Art. 269F",
+        "right": "Publicar o vender la lista de números telefónicos de estudiantes."
+      },
+      {
+        "left": "Art. 269G",
+        "right": "Crear una web falsa idéntica a Nequi para robar claves de acceso."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "moduleId": 7,
+    "type": "multiple-choice",
+    "question": "¿Cuál es la ruta digital oficial del Estado colombiano para presentar una denuncia penal formal por delitos informáticos o ciberestafas?",
+    "explanation": "La Fiscalía ofrece Denuncia Fácil para informar hechos delictivos. El CAI Virtual brinda orientación y reporte de incidentes.",
+    "options": [
+      {
+        "id": "a",
+        "text": "La sección de comentarios de una red social."
+      },
+      {
+        "id": "b",
+        "text": "Los canales oficiales de denuncia de la Fiscalía, como Denuncia Fácil."
+      },
+      {
+        "id": "c",
+        "text": "Un mensaje privado a un influencer de tecnología."
+      },
+      {
+        "id": "d",
+        "text": "Un correo electrónico dirigido al rector del colegio."
+      }
+    ],
+    "correctAnswer": "b"
+  }
+]

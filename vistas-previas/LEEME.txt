@@ -1,0 +1,2 @@
+REFERENCIAS DE DISEÑO DE LA VERSIÓN 1.3 (NO CAPTURAS DE 1.4).
+Se conserva su estilo visual. Las imágenes son muestras estáticas renderizadas en Chromium en la edición anterior; los controles no son interactivos y los iconos de la muestra son provisionales. La edición 1.4 amplía la lectura a 28 páginas por capítulo.

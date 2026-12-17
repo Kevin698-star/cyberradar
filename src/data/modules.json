@@ -1,0 +1,390 @@
+[
+  {
+    "id": 1,
+    "title": "Introducción a la Ingeniería Social",
+    "content": [
+      "¿Alguna vez has visto cómo alguien convence a otra persona de entregar algo valioso sin usar la fuerza, solo hablando? En el mundo digital pasa exactamente lo mismo. La ingeniería social no requiere que un atacante sea un genio de la programación o que descifre códigos complejos; solo necesita entender cómo pensamos, qué nos da curiosidad, qué nos asusta o qué deseamos, para manipularnos y hacer que le entreguemos nuestras llaves digitales sin darle ni una patada a la puerta.",
+      "A los adolescentes de grados 9°, 10° y 11° les fascina la tecnología, pero los cibercriminales lo saben y aprovechan esa confianza cotidiana. Nos envían enlaces con fotos comprometedoras, sorteos de consolas, códigos para juegos o alertas falsas de que nuestra red social favorita será cerrada. En lugar de atacar el celular o la computadora, atacan el factor humano, que puede ser vulnerable al engaño.",
+      "Entender la ingeniería social es como aprender los trucos de un mago: una vez que sabes cómo funciona el truco, puedes reconocer mejor muchos engaños. No se trata de vivir con miedo a internet, sino de desarrollar un «radar digital» bien calibrado.",
+      "Ingeniería Social: Técnica de manipulación psicológica utilizada por atacantes para engañar a las personas con el fin de que revelen información confidencial o realicen acciones que comprometan su seguridad.",
+      "Factor Humano: El componente de las personas dentro de la cadena de seguridad de la información. Es el objetivo principal de la ingeniería social.",
+      "Vector de Ataque: El medio o canal específico (correo, mensaje, llamada, USB) que utiliza el atacante para ponerse en contacto con la víctima.",
+      "Información Confidencial: Datos personales o sensibles que no deben compartirse públicamente (contraseñas, datos bancarios, números de documento, dirección, fotos privadas)."
+    ],
+    "case": "Camilo, un estudiante de 15 años de grado 10° del Colegio Provincial San José de Pamplona, recibe un mensaje directo en Instagram de una cuenta que parece ser de una compañera de clase: «¡Oiga Camilo, mire este video donde usted sale haciendo el oso en la cancha del colegio! [video-pamplona.example/video]». Movido por la pena y la curiosidad, Camilo siente la urgencia de dar clic de inmediato para ver de qué se trata.",
+    "dimensions": [
+      {
+        "title": "Señales de alerta",
+        "items": [
+          "El mensaje apela a la vergüenza inmediata y a la curiosidad desmedida.",
+          "La dirección web (video-pamplona.example) no corresponde a ninguna plataforma o red social oficial conocida.",
+          "El lenguaje del mensaje es genérico y apresurado."
+        ]
+      },
+      {
+        "title": "Técnicas de manipulación",
+        "items": [
+          "Curiosidad extrema: explotar el deseo de saber qué dicen o muestran sobre él.",
+          "Urgencia / presión social: generar temor a la humillación ante sus compañeros para obligarlo a actuar sin pensar."
+        ]
+      },
+      {
+        "title": "Medidas de prevención",
+        "items": [
+          "No abrir enlaces acortados o sospechosos, por muy llamativo que sea el mensaje.",
+          "Verificar la veracidad del mensaje por otro medio (por ejemplo, hablándole directamente a su compañera en el salón o por llamada telefónica).",
+          "Desconfiar de sitios web que soliciten iniciar sesión nuevamente para «ver un contenido»."
+        ]
+      },
+      {
+        "title": "Aspectos legales",
+        "items": [
+          "Ley 1273 de 2009 — Art. 269A: puede ser pertinente si se accede a la cuenta sin autorización; el enlace por sí solo no demuestra el delito.",
+          "Entidad de denuncia: CAI Virtual de la Policía Nacional (caivirtual.policia.gov.co).",
+          "La calificación jurídica depende de los hechos y de los requisitos del artículo; este ejercicio no sustituye asesoría legal."
+        ]
+      },
+      {
+        "title": "Buenas prácticas",
+        "items": [
+          "Pausar 10 segundos antes de hacer clic impulsivamente ante un mensaje alarmante.",
+          "Mantener el sentido crítico frente a enlaces compartidos por mensajería o redes sociales."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Tipos de Ataques",
+    "content": [
+      "Los ciberdelincuentes han desarrollado diferentes formatos de engaño según el canal y la estrategia que utilicen. Para no caer en sus trampas, debemos reconocer la anatomía de cada tipo de ataque. A continuación, se presentan las principales modalidades mediante tarjetas de identificación técnica:",
+      "Phishing (pesca de credenciales) — Mensajes engañosos, masivos o dirigidos, que simulan provenir de una fuente confiable para obtener datos o inducir una acción insegura. El correo electrónico es un canal frecuente.",
+      "Ejemplo cotidiano: Un correo de «Soporte Institucional» que exige ingresar a un enlace para no perder la cuenta de correo del colegio.",
+      "Smishing (phishing por SMS) — Mensajes de texto (SMS) que contienen enlaces engañosos o solicitudes de datos, a veces con un número de teléfono para llamar con urgencia.",
+      "Ejemplo cotidiano: «Su paquete de Servientrega tiene la dirección incompleta. Actualícela hoy en [enlace-falso] o será devuelto».",
+      "Vishing (phishing por voz) — Llamadas telefónicas donde el atacante suplanta la identidad de una entidad financiera, empresa de telefonía o autoridad mediante técnicas de persuasión hablada.",
+      "Ejemplo cotidiano: Una llamada del «departamento de seguridad del banco» alertando sobre una compra sospechosa para pedir el código de verificación por teléfono.",
+      "Baiting (cebo) — Promesa de un bien atractivo (físico o digital) para tentar a la víctima a infectar su equipo o entregar información personal.",
+      "Ejemplo cotidiano: Encontrar una memoria USB abandonada en el pasillo del colegio con la etiqueta «Examen Final de Matemáticas 11°».",
+      "Pretexting (creación de un pretexto) — Creación de un escenario ficticio muy elaborado donde el atacante asume un rol de autoridad o servicio para ganarse la confianza y pedir datos.",
+      "Ejemplo cotidiano: Un mensaje de alguien que se hace pasar por un funcionario de la Universidad de Pamplona ofreciendo becas directas sin inscripción previa.",
+      "Quishing (phishing mediante código QR) — Alteración o creación de códigos QR físicos o digitales que redirigen a sitios web maliciosos o descargan archivos infectados.",
+      "Ejemplo cotidiano: Un afiche pegado en el parque principal de Pamplona con un QR que promete «wifi gratis» al registrar usuario y contraseña."
+    ],
+    "case": "Valentina, estudiante de 16 años de grado 11° del Colegio Provincial San José, encuentra una memoria USB sobre una mesa de la cafetería escolar. La memoria tiene una cinta adhesiva con el texto escrito a mano «Fotos Promoción 11° - Inéditas». Valentina decide conectarla a su portátil personal para curiosear el contenido.",
+    "dimensions": [
+      {
+        "title": "Señales de alerta",
+        "items": [
+          "Dispositivo de almacenamiento desconocido dejado desatendido en un lugar público.",
+          "Título altamente llamativo orientado a generar curiosidad en un grupo específico (grado 11°).",
+          "Ausencia de un propietario visible."
+        ]
+      },
+      {
+        "title": "Técnicas de manipulación",
+        "items": [
+          "Baiting (cebo): usar un objeto físico atractivo para lograr que la víctima ejecute software no autorizado.",
+          "Curiosidad social: explotar el deseo de ver fotografías exclusivas de su grupo escolar."
+        ]
+      },
+      {
+        "title": "Medidas de prevención",
+        "items": [
+          "Jamás conectar memorias USB de procedencia desconocida a ningún equipo personal o institucional.",
+          "Entregar los objetos encontrados a la coordinación o administración del colegio.",
+          "Utilizar antivirus activado y actualizado con análisis automático de dispositivos extraíbles."
+        ]
+      },
+      {
+        "title": "Aspectos legales",
+        "items": [
+          "Ley 1273 de 2009 — Art. 269E (Uso de software malicioso): aplica a quien produzca, trafique, adquiera, distribuya o introduzca programas informáticos de efectos dañinos.",
+          "Entidad de denuncia: CAI Virtual de la Policía Nacional.",
+          "La calificación jurídica depende de los hechos y de los requisitos del artículo; este ejercicio no sustituye asesoría legal."
+        ]
+      },
+      {
+        "title": "Buenas prácticas",
+        "items": [
+          "Configurar el sistema operativo para deshabilitar la reproducción automática (Autorun) de unidades USB.",
+          "Comprender que los riesgos digitales también se transmiten a través de medios físicos."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Canales de Ataque",
+    "content": [
+      "Los vectores o canales son las avenidas por donde viajan las trampas digitales. Conocer el propósito del atacante en cada canal permite reaccionar de forma adecuada. A continuación, se analizan los principales canales de ataque:",
+      "Correo electrónico (personal e institucional) — información que busca robar el atacante: credenciales de acceso (usuario y contraseña), información académica, datos bancarios de los acudientes, archivos adjuntos comprometedores.",
+      "Enfoque del atacante: envío de mensajes formales simulando ser plataformas como Google Classroom, bancos o la administración escolar.",
+      "Redes sociales (Instagram, TikTok, Facebook) — información que busca robar el atacante: fotografías privadas, listado de contactos, acceso a la cuenta para suplantar identidad, hábitos de localización en Pamplona.",
+      "Enfoque del atacante: cuentas clonadas de amigos, falsos influencers regalando productos o supuestas agencias de talento.",
+      "Mensajería instantánea (WhatsApp, Telegram) — información que busca robar el atacante: el código de verificación de 6 dígitos de WhatsApp, dinero mediante transferencias (Nequi/Daviplata), listas de contactos.",
+      "Enfoque del atacante: mensajes urgentes como «¡Hola! Te envié un código de 6 dígitos por error a tu número, ¿me lo reenvías por favor?».",
+      "Llamadas telefónicas (red celular) — información que busca robar el atacante: números de tarjetas de crédito, nombres de familiares, confirmación de horarios en los que la casa se encuentra sola.",
+      "Enfoque del atacante: falsos premios de operadores móviles o intimidación simulando emergencias familiares (modalidad de extorsión).",
+      "Sitios web falsos y ventanas emergentes — información que busca robar el atacante: datos de inicio de sesión, información de pago, descarga involuntaria de programas espía (spyware).",
+      "Enfoque del atacante: páginas idénticas a las plataformas de inicio de sesión originales que aparecen tras hacer clic en anuncios engañosos o descargas de programas «piratas»."
+    ],
+    "case": "Mateo, de 14 años y estudiante de 9° grado, recibe un mensaje de WhatsApp desde un número desconocido con el logo oficial de Free Fire: «¡Felicidades! Has sido seleccionado para recibir 5.000 diamantes gratis. Para reclamarlos ingresa a [premios-juego.example] e inicia sesión con tu cuenta de Facebook».",
+    "dimensions": [
+      {
+        "title": "Señales de alerta",
+        "items": [
+          "Mensaje no solicitado proveniente de un número no verificado.",
+          "Promesa de recompensas o ítems de pago de forma gratuita.",
+          "El dominio del mensaje no coincide con el oficial de la empresa.",
+          "Solicitud de credenciales de redes sociales para obtener un beneficio externo."
+        ]
+      },
+      {
+        "title": "Técnicas de manipulación",
+        "items": [
+          "Recompensa ilícita / gratificación instantánea: aprovechar el gusto por los videojuegos para nublar el juicio.",
+          "Suplantación de marca: uso no autorizado de logos comerciales reconocidos."
+        ]
+      },
+      {
+        "title": "Medidas de prevención",
+        "items": [
+          "No proporcionar claves ni iniciar sesión en plataformas de terceros a través de enlaces externos.",
+          "Recordar que las promociones oficiales se anuncian en los canales oficiales; verifica allí cualquier promoción.",
+          "Reportar y bloquear el número remitente en la aplicación de mensajería."
+        ]
+      },
+      {
+        "title": "Aspectos legales",
+        "items": [
+          "Ley 1273 de 2009 — Art. 269G (Suplantación de sitios web para capturar datos personales): delito atribuible a quien diseñe, desarrolle o albergue sitios web falsos.",
+          "Entidad de denuncia: CAI Virtual de la Policía Nacional.",
+          "La calificación jurídica depende de los hechos y de los requisitos del artículo; este ejercicio no sustituye asesoría legal."
+        ]
+      },
+      {
+        "title": "Buenas prácticas",
+        "items": [
+          "Activar la verificación en dos pasos en WhatsApp y en la cuenta vinculada al juego.",
+          "Nunca compartir credenciales de acceso a cambio de incentivos digitales."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Técnicas de Manipulación",
+    "content": [
+      "La ingeniería social puede aprovechar emociones, confianza y presión social. Estas estrategias pueden dificultar que una persona se tome el tiempo de verificar. Entre las más frecuentes están:",
+      "Urgencia: Crear un límite de tiempo artificial («Tiene 5 minutos antes de que su cuenta sea eliminada») para evitar que la víctima piense con cabeza fría o consulte con alguien.",
+      "Autoridad: Hacerse pasar por directivos del colegio, policía, entidades bancarias o profesores para generar obediencia automática.",
+      "Miedo / intimidación: Amenazar con consecuencias legales, expulsión escolar, bloqueo de cuentas o revelación de secretos si no se cumplen sus instrucciones.",
+      "Curiosidad / codicia: Ofrecer regalos, dinero fácil, chismes sobre conocidos o accesos exclusivos para provocar la acción inmediata.",
+      "Aprender a reconocer cuando alguien está intentando alterar tu estado emocional es la mejor defensa preventiva en ciberseguridad."
+    ],
+    "case": "Sofía, estudiante de 16 años de grado 10°, recibe una llamada en su celular. Un hombre con voz firme dice: «Habla el Teniente Gómez de la Policía de Pamplona. Tenemos a un familiar suyo detenido por un accidente grave. Para evitar el traslado a la Fiscalía, debe transferir de inmediato $300.000 por Nequi o su familiar irá a la cárcel hoy mismo. No cuelgue».",
+    "dimensions": [
+      {
+        "title": "Señales de alerta",
+        "items": [
+          "Exigencia de dinero inmediato a través de plataformas de transferencia no institucionales.",
+          "Uso de títulos de autoridad sin validación previa.",
+          "Presión para no colgar ni verificar la información con otras fuentes.",
+          "Incoherencia en los procedimientos legales oficiales."
+        ]
+      },
+      {
+        "title": "Técnicas de manipulación",
+        "items": [
+          "Intimidación y miedo: explotar el pánico por la seguridad o libertad de un ser querido.",
+          "Principio de autoridad: usar rangos militares o policiales para forzar la sumisión.",
+          "Urgencia extrema: impedir la verificación racional imponiendo tiempos límite inmediatos."
+        ]
+      },
+      {
+        "title": "Medidas de prevención",
+        "items": [
+          "Mantener la calma y colgar de inmediato.",
+          "Verificar la situación llamando directamente al familiar supuestamente afectado.",
+          "No realizar ningún pago ni entregar datos personales bajo llamadas extorsivas."
+        ]
+      },
+      {
+        "title": "Aspectos legales",
+        "items": [
+          "Ley 1273 de 2009 — Art. 269F (Violación de datos personales): aplica si los atacantes obtuvieron información familiar previa de forma ilegal.",
+          "Entidad de denuncia: Gaula de la Policía / Fiscalía General de la Nación (línea 165 de extorsión y CAI Virtual).",
+          "La calificación jurídica depende de los hechos y de los requisitos del artículo; este ejercicio no sustituye asesoría legal."
+        ]
+      },
+      {
+        "title": "Buenas prácticas",
+        "items": [
+          "Establecer una «palabra clave familiar» para validar emergencias reales.",
+          "Evitar publicar información detallada sobre la rutina y el núcleo familiar en redes sociales abiertas."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Señales de Alerta",
+    "content": [
+      "Los ataques de ingeniería social suelen dejar rastros e incongruencias visibles. Para identificarlos, es necesario prestar atención a los detalles antes de interactuar con cualquier contenido digital. Antes de hacer clic en un mensaje o correo recibido, el estudiante debe preguntarse:",
+      "Estas señales justifican verificar el mensaje; ninguna de ellas por sí sola demuestra que sea un fraude.",
+      "¿El saludo es impersonal? («Estimado usuario»)",
+      "¿Tiene errores ortográficos o gramática extraña?",
+      "¿La dirección del remitente no coincide con la entidad oficial?",
+      "¿Incluye enlaces a dominios raros? (ej. .xyz, .net-login)",
+      "¿Te pide contraseñas, PIN o dinero con urgencia?"
+    ],
+    "case": "Santiago, estudiante de 17 años de grado 11°, recibe un correo electrónico que dice provenir de «N3tflix Soporte» (notificaciones@pago-streaming.example). El correo indica: «Estimado cliente, su cuenta ha sido suspendida por falta de pago. Ingrese AQUÍ en menos de 1 hora o se eliminará su perfil». Santiago nota que el logo está ligeramente borroso y que la palabra «suspendida» aparece escrita como «suspendidaa».",
+    "dimensions": [
+      {
+        "title": "Señales de alerta",
+        "items": [
+          "Dirección del remitente dudosa (pago-streaming.example no es el dominio oficial netflix.com).",
+          "Saludo impersonal («Estimado cliente»).",
+          "Errores ortográficos y de tipeo («suspendidaa»).",
+          "Amenaza de cierre de cuenta en un tiempo límite de 1 hora.",
+          "Calidad deficiente en los elementos gráficos (logo borroso)."
+        ]
+      },
+      {
+        "title": "Técnicas de manipulación",
+        "items": [
+          "Urgencia / amenaza: generar temor a perder un servicio de entretenimiento de uso continuo.",
+          "Suplantación de marca: imitar los colores y la estructura visual de la empresa legítima."
+        ]
+      },
+      {
+        "title": "Medidas de prevención",
+        "items": [
+          "Revisar minuciosamente la dirección completa del remitente, no solo el nombre visible.",
+          "No hacer clic en enlaces dentro del correo; ingresar directamente desde la aplicación o el navegador oficial.",
+          "Marcar el correo como correo no deseado o phishing."
+        ]
+      },
+      {
+        "title": "Aspectos legales",
+        "items": [
+          "Ley 1273 de 2009 — Art. 269G (Suplantación de sitios web para capturar datos personales): se configura al direccionar mediante un enlace engañoso a una pasarela de pago falsa.",
+          "Entidad de denuncia: CAI Virtual de la Policía Nacional.",
+          "La calificación jurídica depende de los hechos y de los requisitos del artículo; este ejercicio no sustituye asesoría legal."
+        ]
+      },
+      {
+        "title": "Buenas prácticas",
+        "items": [
+          "Verificar el estado real de la suscripción directamente en la plataforma oficial.",
+          "Utilizar filtros antiphishing activados en la cuenta de correo electrónico."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Prevención y Buenas Prácticas",
+    "content": [
+      "La protección en el entorno digital no depende de la suerte, sino del desarrollo de hábitos de higiene digital estructurados. Adoptar medidas preventivas de forma cotidiana reduce radicalmente la superficie de exposición a ciberataques. Las principales capas de protección son:",
+      "Autenticación en dos pasos (2FA): Capa adicional de seguridad que exige no solo la contraseña, sino un código temporal generado en tu celular o aplicación autenticadora.",
+      "Gestión de contraseñas fuertes: utiliza claves largas, únicas y difíciles de adivinar. Un gestor de contraseñas puede ayudarte a generarlas y guardarlas.",
+      "Verificación por segundo canal: Si recibes un mensaje sospechoso de un amigo o familiar pidiendo dinero o claves, contáctalo mediante una llamada directa antes de responder.",
+      "Actualización del sistema: Mantener actualizado el sistema operativo y las aplicaciones para corregir vulnerabilidades conocidas de seguridad."
+    ],
+    "case": "Isabella, estudiante de 15 años de grado 9°, recibe un mensaje por Instagram de su mejor amiga Juliana: «Isa, cambié de celular y se me bloqueó el Nequi, ¿me dejas dar tu número para que te llegue un código y me lo pasas por favor?». Isabella recuerda los talleres de ciberseguridad, pausa la conversación, abre la aplicación de llamadas y marca al número de Juliana para confirmar si realmente es ella.",
+    "dimensions": [
+      {
+        "title": "Señales de alerta",
+        "items": [
+          "Solicitud de códigos de seguridad de terceros enviados al número personal.",
+          "Explicación poco clara sobre el bloqueo de aplicaciones financieras.",
+          "Cambio repentino de conducta de la cuenta."
+        ]
+      },
+      {
+        "title": "Técnicas de manipulación",
+        "items": [
+          "Abuso de la confianza / amistad: explotar la disposición natural a ayudar a un ser cercano.",
+          "Suplantación de cuenta: la cuenta de Instagram de la amiga había sido tomada previamente por un atacante."
+        ]
+      },
+      {
+        "title": "Medidas de prevención",
+        "items": [
+          "Aplicar el principio de «verificar siempre antes de confiar».",
+          "Utilizar un canal alternativo (llamada convencional) para confirmar la autenticidad del requerimiento.",
+          "Negarse tajantemente a compartir códigos SMS o tokens de autenticación."
+        ]
+      },
+      {
+        "title": "Aspectos legales",
+        "items": [
+          "Ley 1273 de 2009 — Art. 269A (Acceso abusivo a un sistema informático) y Art. 269F (Violación de datos personales): aplica al apoderarse de cuentas de terceros y solicitar datos restringidos.",
+          "Entidad de denuncia: CAI Virtual de la Policía Nacional.",
+          "La calificación jurídica depende de los hechos y de los requisitos del artículo; este ejercicio no sustituye asesoría legal."
+        ]
+      },
+      {
+        "title": "Buenas prácticas",
+        "items": [
+          "Activar la verificación en dos pasos (2FA) en todas las redes sociales y aplicaciones de mensajería.",
+          "Crear conciencia entre el grupo de amigos sobre los riesgos de prestar números para códigos de verificación."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Aspectos Legales y Cultura Digital / Casos Reales",
+    "content": [
+      "En Colombia, la Ley 1273 de 2009 incorporó delitos relacionados con la protección de la información y los datos al Código Penal. Algunas conductas digitales pueden tener consecuencias penales si cumplen los requisitos de cada delito. Conoce cuatro artículos y las rutas institucionales de orientación y denuncia:",
+      "Art. 269A — Acceso abusivo a un sistema informático: Ingresar o mantenerse en un sistema, red o cuenta sin autorización o por fuera de lo acordado.",
+      "Art. 269E — Uso de software malicioso: contempla, sin autorización, conductas como producir, distribuir o introducir programas de efectos dañinos.",
+      "Art. 269F — Violación de datos personales: contempla conductas no autorizadas sobre datos personales contenidos en archivos, bases de datos o medios similares, bajo las condiciones previstas por la ley.",
+      "Art. 269G — Suplantación de sitios web para capturar datos personales: Diseñar o publicar páginas web falsas para robar información confidencial.",
+      "Rutas oficiales de denuncia en Colombia:",
+      "CAI Virtual de la Policía Nacional: canal especializado para reportar incidentes y recibir orientación.",
+      "Fiscalía General de la Nación: consulta sus canales oficiales, como Denuncia Fácil, para presentar denuncias penales."
+    ],
+    "case": "Andrés, estudiante de 17 años de grado 11°, descubre que un sitio web imita el inicio de sesión de la plataforma de notas del colegio. Decide no introducir datos ni intentar acceder a información ajena. Conserva la URL y una captura sin datos personales e informa a las autoridades escolares.",
+    "dimensions": [
+      {
+        "title": "Señales de alerta",
+        "items": [
+          "Dirección URL diferente al portal oficial institucional.",
+          "Captura ilegítima de credenciales de acceso de la comunidad educativa."
+        ]
+      },
+      {
+        "title": "Técnicas de manipulación",
+        "items": [
+          "Suplantación institucional: engañar a la comunidad educativa para recolectar información sensible."
+        ]
+      },
+      {
+        "title": "Medidas de prevención",
+        "items": [
+          "No utilizar el sitio clonado ni ingresar credenciales de prueba.",
+          "Informar de inmediato a la coordinación del colegio y a los administradores del sistema."
+        ]
+      },
+      {
+        "title": "Aspectos legales",
+        "items": [
+          "Ley 1273 de 2009 — Art. 269G (Suplantación de sitios web) y Art. 269F (Violación de datos personales): los creadores del sitio falso incurren en delitos tipificados con penas de prisión.",
+          "Entidad de denuncia: Fiscalía General de la Nación y CAI Virtual de la Policía Nacional.",
+          "La calificación jurídica depende de los hechos y de los requisitos del artículo; este ejercicio no sustituye asesoría legal."
+        ]
+      },
+      {
+        "title": "Buenas prácticas",
+        "items": [
+          "Reportar formalmente las amenazas digitales encontradas en lugar de difundirlas o aprovecharlas.",
+          "Fomentar la ética y la cultura de ciberseguridad en la comunidad académica."
+        ]
+      }
+    ]
+  }
+]

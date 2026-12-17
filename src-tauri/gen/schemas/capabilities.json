@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Ventana principal sin permisos de acceso al sistema de archivos ni red externa","local":true,"windows":["main"],"permissions":["core:default"]}}

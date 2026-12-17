@@ -1,0 +1,310 @@
+[
+  {
+    "id": 101,
+    "moduleId": 1,
+    "type": "true-false",
+    "question": "La ingeniería social es un tipo de ataque informático que únicamente utiliza virus informáticos y códigos de programación complejos para vulnerar dispositivos.",
+    "explanation": "La ingeniería social se basa principalmente en la manipulación psicológica del ser humano para que entregue información voluntariamente, no en la programación.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadero"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctAnswer": "false"
+  },
+  {
+    "id": 102,
+    "moduleId": 1,
+    "type": "multiple-choice",
+    "question": "¿Cuál de los siguientes elementos representa el objetivo principal de un ataque de ingeniería social?",
+    "explanation": "La opción B refleja la definición exacta: el foco del ataque es manipular el factor humano para obtener acceso a datos o sistemas.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Romper el antivirus de la computadora de forma remota."
+      },
+      {
+        "id": "b",
+        "text": "Engañar a la persona para que realice una acción o entregue datos confidenciales."
+      },
+      {
+        "id": "c",
+        "text": "Dañar físicamente los componentes internos del celular."
+      },
+      {
+        "id": "d",
+        "text": "Aumentar la velocidad de conexión a internet de la víctima."
+      }
+    ],
+    "correctAnswer": "b"
+  },
+  {
+    "id": 103,
+    "moduleId": 2,
+    "type": "true-false",
+    "question": "El smishing es una variante de ingeniería social que utiliza llamadas telefónicas con voz generada por inteligencia artificial para robar claves.",
+    "explanation": "El smishing utiliza mensajes de texto (SMS) o mensajería; el ataque realizado mediante llamadas de voz se denomina vishing.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadero"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctAnswer": "false"
+  },
+  {
+    "id": 104,
+    "moduleId": 2,
+    "type": "multiple-choice",
+    "question": "Si un atacante coloca un código QR falso sobre el menú de un restaurante o cartel público para redirigirte a un sitio malicioso, ¿qué tipo de ataque está ejecutando?",
+    "explanation": "El quishing es el término específico para la suplantación y el uso malicioso de códigos QR.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pretexting."
+      },
+      {
+        "id": "b",
+        "text": "Quishing."
+      },
+      {
+        "id": "c",
+        "text": "Vishing."
+      },
+      {
+        "id": "d",
+        "text": "Doxing."
+      }
+    ],
+    "correctAnswer": "b"
+  },
+  {
+    "id": 105,
+    "moduleId": 3,
+    "type": "true-false",
+    "question": "Si recibes un SMS pidiéndote el código de verificación de 6 dígitos de WhatsApp, es seguro compartirlo siempre y cuando el remitente diga ser del equipo de soporte.",
+    "explanation": "Ninguna plataforma ni equipo de soporte solicita códigos de verificación privados; compartirlos entrega el control total de la cuenta.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadero"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctAnswer": "false"
+  },
+  {
+    "id": 106,
+    "moduleId": 3,
+    "type": "multiple-choice",
+    "question": "¿Cuál es el objetivo principal de los atacantes cuando crean un sitio web falso clonado de un banco o red social?",
+    "explanation": "Los sitios clonados están diseñados específicamente para engañar al usuario y registrar la información que ingrese (Art. 269G).",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reparar los errores de diseño del sitio original."
+      },
+      {
+        "id": "b",
+        "text": "Capturar las credenciales y datos privados que el usuario digite."
+      },
+      {
+        "id": "c",
+        "text": "Mejorar la velocidad de carga de la página original."
+      },
+      {
+        "id": "d",
+        "text": "Ayudar a recuperar contraseñas olvidadas."
+      }
+    ],
+    "correctAnswer": "b"
+  },
+  {
+    "id": 107,
+    "moduleId": 4,
+    "type": "true-false",
+    "question": "La técnica de manipulación basada en la «urgencia» busca dar a la víctima tiempo suficiente para analizar la situación con calma antes de actuar.",
+    "explanation": "La urgencia busca exactamente lo contrario: presionar a la víctima para que actúe de manera impulsiva y sin reflexionar.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadero"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctAnswer": "false"
+  },
+  {
+    "id": 108,
+    "moduleId": 4,
+    "type": "multiple-choice",
+    "question": "Cuando un atacante envía un correo haciéndose pasar por el rector del colegio exigiendo la entrega inmediata de la lista de teléfonos de tus compañeros, ¿qué disparador psicológico está utilizando principalmente?",
+    "explanation": "Utiliza la figura de poder o jerarquía (el rector) para inducir el cumplimiento de la orden sin cuestionar la solicitud.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reciprocidad."
+      },
+      {
+        "id": "b",
+        "text": "Autoridad."
+      },
+      {
+        "id": "c",
+        "text": "Empatía."
+      },
+      {
+        "id": "d",
+        "text": "Distracción."
+      }
+    ],
+    "correctAnswer": "b"
+  },
+  {
+    "id": 109,
+    "moduleId": 5,
+    "type": "true-false",
+    "question": "Si un mensaje proviene de un contacto conocido, podemos asumir con absoluta certeza que el enlace adjunto es 100 % seguro.",
+    "explanation": "La cuenta del contacto pudo haber sido hackeada o infectada para reenviar enlaces maliciosos de forma automática a toda su agenda.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadero"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctAnswer": "false"
+  },
+  {
+    "id": 110,
+    "moduleId": 5,
+    "type": "multiple-choice",
+    "question": "¿Cuál de las siguientes direcciones de correo electrónico es la más sospechosa de ser un ataque de phishing que suplanta al Banco Agrario?",
+    "explanation": "El uso de dominios no oficiales, guiones excesivos y extensiones como .xyz identifica claramente una dirección fraudulenta.",
+    "options": [
+      {
+        "id": "a",
+        "text": "servicioalcliente@bancoagrario.gov.co"
+      },
+      {
+        "id": "b",
+        "text": "notificaciones@bancoagrario.com.co"
+      },
+      {
+        "id": "c",
+        "text": "seguridad-bancoagrario-colombia@free-mail-service.xyz"
+      },
+      {
+        "id": "d",
+        "text": "soporte@bancoagrario.gov.co"
+      }
+    ],
+    "correctAnswer": "c"
+  },
+  {
+    "id": 111,
+    "moduleId": 6,
+    "type": "true-false",
+    "question": "Usar la misma contraseña en todas tus cuentas de redes sociales y correo es una buena práctica porque evita que las olvides.",
+    "explanation": "Si un atacante descubre esa única clave, obtendrá acceso inmediato a todas tus cuentas y servicios digitales (efecto dominó).",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadero"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctAnswer": "false"
+  },
+  {
+    "id": 112,
+    "moduleId": 6,
+    "type": "multiple-choice",
+    "question": "¿Qué función cumple la autenticación en dos pasos (2FA)?",
+    "explanation": "La 2FA añade una barrera de protección, aunque no elimina todos los riesgos.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Duplicar la velocidad con la que se inician las sesiones."
+      },
+      {
+        "id": "b",
+        "text": "Solicitar una segunda comprobación (como un código temporal) además de la contraseña al iniciar sesión."
+      },
+      {
+        "id": "c",
+        "text": "Guardar copias de tus fotos en dos servidores distintos."
+      },
+      {
+        "id": "d",
+        "text": "Eliminar automáticamente los virus que ingresan por correo."
+      }
+    ],
+    "correctAnswer": "b"
+  },
+  {
+    "id": 113,
+    "moduleId": 7,
+    "type": "true-false",
+    "question": "De acuerdo con la Ley 1273 de 2009, crear una página web idéntica a la de un banco para obtener contraseñas de usuarios constituye el delito de suplantación de sitios web (Art. 269G).",
+    "explanation": "El artículo 269G castiga específicamente el diseño, desarrollo o alojamiento de sitios web falsos creados para capturar datos personales de forma engañosa.",
+    "options": [
+      {
+        "id": "true",
+        "text": "Verdadero"
+      },
+      {
+        "id": "false",
+        "text": "Falso"
+      }
+    ],
+    "correctAnswer": "true"
+  },
+  {
+    "id": 114,
+    "moduleId": 7,
+    "type": "multiple-choice",
+    "question": "¿Cuál entidad colombiana ofrece el CAI Virtual para reportar incidentes de seguridad digital?",
+    "explanation": "El CAI Virtual es la unidad cibernética especializada de la Policía Nacional de Colombia encargada de la atención e investigación de delitos informáticos.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ministerio de Educación Nacional."
+      },
+      {
+        "id": "b",
+        "text": "Policía Nacional de Colombia."
+      },
+      {
+        "id": "c",
+        "text": "Alcaldía Municipal de Pamplona."
+      },
+      {
+        "id": "d",
+        "text": "Superintendencia de Industria y Comercio."
+      }
+    ],
+    "correctAnswer": "b"
+  }
+]
